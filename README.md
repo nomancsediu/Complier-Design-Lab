@@ -281,6 +281,3 @@ int main(){
 }
 ```
 
----
-
-✅ **All 15 regex patterns with full C programs are included in this single document.**
